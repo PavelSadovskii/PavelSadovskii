@@ -1,18 +1,11 @@
 ### Hi there, I'm Pavel Sadovskii
 
-## I'm a first-year Artificial Intelligence student at [Johannes Kepler University Linz]!
-- 🥅 2026 Goals: I'm going to find my first job in IT
-- ⚡ Fun fact: I have a Polish surname, and I lived in Poland for almost four years, but these are two unrelated facts
-
-
-
+## I'm a second-year Artificial Intelligence student at [Johannes Kepler University Linz]!
 
 ### Stack: 
 **Python:** Pandas, Numpy, Matplotlib, SciPy, Scikit-learn, TensorFlow, Keras
 
 **Sql**
-
-
 
 ### Connect with me:
 [<img align="left" alt="pavel_sadovskii | LinkedIn" width="22px" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" />][linkedin]
